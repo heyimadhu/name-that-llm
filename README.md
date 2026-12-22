@@ -112,7 +112,7 @@ name-that-llm/
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/heyimadhu/name-that-llm.git
 cd name-that-llm
 ```
 
