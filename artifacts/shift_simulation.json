@@ -1,0 +1,645 @@
+{
+  "per_family": {
+    "gpt": {
+      "name": "GPT (ungrouped OOF)",
+      "dir_alpha": 1.0,
+      "n_trials": 200,
+      "n_sub": 750,
+      "em_prior_mae": 0.0879,
+      "mean_pred_prior_mae": 0.1044,
+      "methods": {
+        "argmax": {
+          "bacc_mean": 0.4739,
+          "bacc_std": 0.0332,
+          "bacc_p05": 0.4157,
+          "bacc_min": 0.3648,
+          "acc_mean": 0.4846,
+          "logloss_mean": 1.2763
+        },
+        "prior_adj_damped": {
+          "bacc_mean": 0.4722,
+          "bacc_std": 0.0354,
+          "bacc_p05": 0.4052,
+          "bacc_min": 0.3634,
+          "acc_mean": 0.4609,
+          "logloss_mean": 1.3178
+        },
+        "prior_adj_full": {
+          "bacc_mean": 0.4669,
+          "bacc_std": 0.0363,
+          "bacc_p05": 0.3959,
+          "bacc_min": 0.3526,
+          "acc_mean": 0.4373,
+          "logloss_mean": 1.3666
+        },
+        "em_prior_sld": {
+          "bacc_mean": 0.3955,
+          "bacc_std": 0.0457,
+          "bacc_p05": 0.3131,
+          "bacc_min": 0.2105,
+          "acc_mean": 0.5354,
+          "logloss_mean": 1.81
+        },
+        "sinkhorn_uniform": {
+          "bacc_mean": 0.4636,
+          "bacc_std": 0.0363,
+          "bacc_p05": 0.3933,
+          "bacc_min": 0.3377,
+          "acc_mean": 0.4219,
+          "logloss_mean": 1.4028
+        },
+        "sinkhorn_0744_mix": {
+          "bacc_mean": 0.4732,
+          "bacc_std": 0.0346,
+          "bacc_p05": 0.4126,
+          "bacc_min": 0.3702,
+          "acc_mean": 0.4729,
+          "logloss_mean": 1.2963
+        },
+        "sinkhorn_em_target": {
+          "bacc_mean": 0.4419,
+          "bacc_std": 0.0337,
+          "bacc_p05": 0.3924,
+          "bacc_min": 0.3394,
+          "acc_mean": 0.516,
+          "logloss_mean": 1.2929
+        },
+        "em_likelihood_bacc": {
+          "bacc_mean": 0.4739,
+          "bacc_std": 0.0332,
+          "bacc_p05": 0.4157,
+          "bacc_min": 0.3648,
+          "acc_mean": 0.4846,
+          "logloss_mean": 1.2763
+        },
+        "em_damped_0.5": {
+          "bacc_mean": 0.4301,
+          "bacc_std": 0.0334,
+          "bacc_p05": 0.3846,
+          "bacc_min": 0.29,
+          "acc_mean": 0.5243,
+          "logloss_mean": 1.4145
+        }
+      }
+    },
+    "claude": {
+      "name": "CLAUDE (ungrouped OOF)",
+      "dir_alpha": 1.0,
+      "n_trials": 200,
+      "n_sub": 749,
+      "em_prior_mae": 0.0599,
+      "mean_pred_prior_mae": 0.0963,
+      "methods": {
+        "argmax": {
+          "bacc_mean": 0.5506,
+          "bacc_std": 0.0365,
+          "bacc_p05": 0.4937,
+          "bacc_min": 0.4318,
+          "acc_mean": 0.547,
+          "logloss_mean": 1.1511
+        },
+        "prior_adj_damped": {
+          "bacc_mean": 0.5442,
+          "bacc_std": 0.0356,
+          "bacc_p05": 0.4834,
+          "bacc_min": 0.4094,
+          "acc_mean": 0.5179,
+          "logloss_mean": 1.205
+        },
+        "prior_adj_full": {
+          "bacc_mean": 0.5373,
+          "bacc_std": 0.0347,
+          "bacc_p05": 0.4809,
+          "bacc_min": 0.4044,
+          "acc_mean": 0.4876,
+          "logloss_mean": 1.2689
+        },
+        "em_prior_sld": {
+          "bacc_mean": 0.452,
+          "bacc_std": 0.0556,
+          "bacc_p05": 0.3498,
+          "bacc_min": 0.2833,
+          "acc_mean": 0.6103,
+          "logloss_mean": 1.103
+        },
+        "sinkhorn_uniform": {
+          "bacc_mean": 0.5305,
+          "bacc_std": 0.0357,
+          "bacc_p05": 0.4681,
+          "bacc_min": 0.3872,
+          "acc_mean": 0.4652,
+          "logloss_mean": 1.3318
+        },
+        "sinkhorn_0744_mix": {
+          "bacc_mean": 0.5476,
+          "bacc_std": 0.0355,
+          "bacc_p05": 0.4888,
+          "bacc_min": 0.4311,
+          "acc_mean": 0.5324,
+          "logloss_mean": 1.1792
+        },
+        "sinkhorn_em_target": {
+          "bacc_mean": 0.5153,
+          "bacc_std": 0.0421,
+          "bacc_p05": 0.4468,
+          "bacc_min": 0.4023,
+          "acc_mean": 0.5877,
+          "logloss_mean": 1.0411
+        },
+        "em_likelihood_bacc": {
+          "bacc_mean": 0.5493,
+          "bacc_std": 0.0363,
+          "bacc_p05": 0.4917,
+          "bacc_min": 0.4318,
+          "acc_mean": 0.5456,
+          "logloss_mean": 1.151
+        },
+        "em_damped_0.5": {
+          "bacc_mean": 0.498,
+          "bacc_std": 0.0452,
+          "bacc_p05": 0.4207,
+          "bacc_min": 0.3581,
+          "acc_mean": 0.6004,
+          "logloss_mean": 1.0341
+        }
+      }
+    },
+    "gemini": {
+      "name": "GEMINI (ungrouped OOF)",
+      "dir_alpha": 1.0,
+      "n_trials": 200,
+      "n_sub": 600,
+      "em_prior_mae": 0.0777,
+      "mean_pred_prior_mae": 0.1278,
+      "methods": {
+        "argmax": {
+          "bacc_mean": 0.5244,
+          "bacc_std": 0.0349,
+          "bacc_p05": 0.4707,
+          "bacc_min": 0.4431,
+          "acc_mean": 0.5202,
+          "logloss_mean": 1.092
+        },
+        "prior_adj_damped": {
+          "bacc_mean": 0.5266,
+          "bacc_std": 0.0374,
+          "bacc_p05": 0.4719,
+          "bacc_min": 0.4325,
+          "acc_mean": 0.5068,
+          "logloss_mean": 1.1291
+        },
+        "prior_adj_full": {
+          "bacc_mean": 0.523,
+          "bacc_std": 0.0379,
+          "bacc_p05": 0.4699,
+          "bacc_min": 0.4108,
+          "acc_mean": 0.4872,
+          "logloss_mean": 1.1732
+        },
+        "em_prior_sld": {
+          "bacc_mean": 0.446,
+          "bacc_std": 0.0524,
+          "bacc_p05": 0.3469,
+          "bacc_min": 0.2664,
+          "acc_mean": 0.6164,
+          "logloss_mean": 1.0176
+        },
+        "sinkhorn_uniform": {
+          "bacc_mean": 0.5174,
+          "bacc_std": 0.0393,
+          "bacc_p05": 0.461,
+          "bacc_min": 0.4069,
+          "acc_mean": 0.4708,
+          "logloss_mean": 1.2153
+        },
+        "sinkhorn_0744_mix": {
+          "bacc_mean": 0.5256,
+          "bacc_std": 0.037,
+          "bacc_p05": 0.4687,
+          "bacc_min": 0.4397,
+          "acc_mean": 0.5122,
+          "logloss_mean": 1.111
+        },
+        "sinkhorn_em_target": {
+          "bacc_mean": 0.4999,
+          "bacc_std": 0.0413,
+          "bacc_p05": 0.4298,
+          "bacc_min": 0.3256,
+          "acc_mean": 0.5811,
+          "logloss_mean": 0.9884
+        },
+        "em_likelihood_bacc": {
+          "bacc_mean": 0.5244,
+          "bacc_std": 0.0349,
+          "bacc_p05": 0.4707,
+          "bacc_min": 0.4431,
+          "acc_mean": 0.5202,
+          "logloss_mean": 1.092
+        },
+        "em_damped_0.5": {
+          "bacc_mean": 0.4853,
+          "bacc_std": 0.0419,
+          "bacc_p05": 0.4143,
+          "bacc_min": 0.3243,
+          "acc_mean": 0.5975,
+          "logloss_mean": 0.9766
+        }
+      }
+    },
+    "glm": {
+      "name": "GLM (ungrouped OOF)",
+      "dir_alpha": 1.0,
+      "n_trials": 200,
+      "n_sub": 300,
+      "em_prior_mae": 0.2167,
+      "mean_pred_prior_mae": 0.2329,
+      "methods": {
+        "argmax": {
+          "bacc_mean": 0.5431,
+          "bacc_std": 0.0365,
+          "bacc_p05": 0.4881,
+          "bacc_min": 0.4288,
+          "acc_mean": 0.5482,
+          "logloss_mean": 0.6924
+        },
+        "prior_adj_damped": {
+          "bacc_mean": 0.5536,
+          "bacc_std": 0.04,
+          "bacc_p05": 0.4907,
+          "bacc_min": 0.4125,
+          "acc_mean": 0.5328,
+          "logloss_mean": 0.6976
+        },
+        "prior_adj_full": {
+          "bacc_mean": 0.5518,
+          "bacc_std": 0.0398,
+          "bacc_p05": 0.4891,
+          "bacc_min": 0.447,
+          "acc_mean": 0.5035,
+          "logloss_mean": 0.703
+        },
+        "em_prior_sld": {
+          "bacc_mean": 0.5111,
+          "bacc_std": 0.0245,
+          "bacc_p05": 0.4852,
+          "bacc_min": 0.4736,
+          "acc_mean": 0.5976,
+          "logloss_mean": 0.7118
+        },
+        "sinkhorn_uniform": {
+          "bacc_mean": 0.5522,
+          "bacc_std": 0.0377,
+          "bacc_p05": 0.493,
+          "bacc_min": 0.4383,
+          "acc_mean": 0.5001,
+          "logloss_mean": 0.7037
+        },
+        "sinkhorn_0744_mix": {
+          "bacc_mean": 0.5502,
+          "bacc_std": 0.0395,
+          "bacc_p05": 0.4916,
+          "bacc_min": 0.4149,
+          "acc_mean": 0.5435,
+          "logloss_mean": 0.6945
+        },
+        "sinkhorn_em_target": {
+          "bacc_mean": 0.521,
+          "bacc_std": 0.0302,
+          "bacc_p05": 0.4815,
+          "bacc_min": 0.4609,
+          "acc_mean": 0.6061,
+          "logloss_mean": 0.6515
+        },
+        "em_likelihood_bacc": {
+          "bacc_mean": 0.5431,
+          "bacc_std": 0.0365,
+          "bacc_p05": 0.4881,
+          "bacc_min": 0.4288,
+          "acc_mean": 0.5482,
+          "logloss_mean": 0.6924
+        },
+        "em_damped_0.5": {
+          "bacc_mean": 0.5154,
+          "bacc_std": 0.0264,
+          "bacc_p05": 0.487,
+          "bacc_min": 0.427,
+          "acc_mean": 0.6002,
+          "logloss_mean": 0.6507
+        }
+      }
+    }
+  },
+  "global_16_oracle_family": {
+    "moderate": {
+      "name": "16-MODEL ORACLE-LAB (moderate)",
+      "dir_alpha": 2.0,
+      "n_trials": 200,
+      "n_sub": 1200,
+      "em_prior_mae": 0.0245,
+      "mean_pred_prior_mae": 0.0234,
+      "methods": {
+        "argmax": {
+          "bacc_mean": 0.519,
+          "bacc_std": 0.0177,
+          "bacc_p05": 0.4888,
+          "bacc_min": 0.4718,
+          "acc_mean": 0.5184,
+          "logloss_mean": 1.1166
+        },
+        "prior_adj_damped": {
+          "bacc_mean": 0.5201,
+          "bacc_std": 0.0176,
+          "bacc_p05": 0.4898,
+          "bacc_min": 0.4751,
+          "acc_mean": 0.5078,
+          "logloss_mean": 1.1371
+        },
+        "prior_adj_full": {
+          "bacc_mean": 0.5176,
+          "bacc_std": 0.0174,
+          "bacc_p05": 0.4864,
+          "bacc_min": 0.4718,
+          "acc_mean": 0.4937,
+          "logloss_mean": 1.1621
+        },
+        "em_prior_sld": {
+          "bacc_mean": 0.46,
+          "bacc_std": 0.0208,
+          "bacc_p05": 0.4232,
+          "bacc_min": 0.3979,
+          "acc_mean": 0.5374,
+          "logloss_mean": 1.4085
+        },
+        "sinkhorn_uniform": {
+          "bacc_mean": 0.515,
+          "bacc_std": 0.0172,
+          "bacc_p05": 0.4862,
+          "bacc_min": 0.4716,
+          "acc_mean": 0.4862,
+          "logloss_mean": 1.2846
+        },
+        "sinkhorn_0744_mix": {
+          "bacc_mean": 0.5202,
+          "bacc_std": 0.0179,
+          "bacc_p05": 0.489,
+          "bacc_min": 0.4744,
+          "acc_mean": 0.5137,
+          "logloss_mean": 1.1267
+        },
+        "sinkhorn_em_target": {
+          "bacc_mean": 0.496,
+          "bacc_std": 0.0186,
+          "bacc_p05": 0.4636,
+          "bacc_min": 0.4244,
+          "acc_mean": 0.5352,
+          "logloss_mean": 1.1281
+        },
+        "em_likelihood_bacc": {
+          "bacc_mean": 0.5185,
+          "bacc_std": 0.0177,
+          "bacc_p05": 0.4875,
+          "bacc_min": 0.4718,
+          "acc_mean": 0.518,
+          "logloss_mean": 1.1165
+        },
+        "em_damped_0.5": {
+          "bacc_mean": 0.4856,
+          "bacc_std": 0.0181,
+          "bacc_p05": 0.4526,
+          "bacc_min": 0.4259,
+          "acc_mean": 0.538,
+          "logloss_mean": 1.1903
+        }
+      }
+    },
+    "realistic": {
+      "name": "16-MODEL ORACLE-LAB (realistic)",
+      "dir_alpha": 1.0,
+      "n_trials": 200,
+      "n_sub": 1200,
+      "em_prior_mae": 0.0241,
+      "mean_pred_prior_mae": 0.0318,
+      "methods": {
+        "argmax": {
+          "bacc_mean": 0.5201,
+          "bacc_std": 0.0256,
+          "bacc_p05": 0.4859,
+          "bacc_min": 0.441,
+          "acc_mean": 0.5205,
+          "logloss_mean": 1.1191
+        },
+        "prior_adj_damped": {
+          "bacc_mean": 0.5203,
+          "bacc_std": 0.0263,
+          "bacc_p05": 0.4828,
+          "bacc_min": 0.4449,
+          "acc_mean": 0.4991,
+          "logloss_mean": 1.1604
+        },
+        "prior_adj_full": {
+          "bacc_mean": 0.5162,
+          "bacc_std": 0.0256,
+          "bacc_p05": 0.4766,
+          "bacc_min": 0.4618,
+          "acc_mean": 0.4745,
+          "logloss_mean": 1.2096
+        },
+        "em_prior_sld": {
+          "bacc_mean": 0.4377,
+          "bacc_std": 0.0311,
+          "bacc_p05": 0.3834,
+          "bacc_min": 0.3433,
+          "acc_mean": 0.5826,
+          "logloss_mean": 1.2786
+        },
+        "sinkhorn_uniform": {
+          "bacc_mean": 0.5141,
+          "bacc_std": 0.026,
+          "bacc_p05": 0.4769,
+          "bacc_min": 0.4422,
+          "acc_mean": 0.466,
+          "logloss_mean": 1.4234
+        },
+        "sinkhorn_0744_mix": {
+          "bacc_mean": 0.5211,
+          "bacc_std": 0.0265,
+          "bacc_p05": 0.4833,
+          "bacc_min": 0.4389,
+          "acc_mean": 0.5113,
+          "logloss_mean": 1.1375
+        },
+        "sinkhorn_em_target": {
+          "bacc_mean": 0.4896,
+          "bacc_std": 0.025,
+          "bacc_p05": 0.4519,
+          "bacc_min": 0.4118,
+          "acc_mean": 0.5638,
+          "logloss_mean": 1.0653
+        },
+        "em_likelihood_bacc": {
+          "bacc_mean": 0.5198,
+          "bacc_std": 0.0256,
+          "bacc_p05": 0.4849,
+          "bacc_min": 0.441,
+          "acc_mean": 0.5201,
+          "logloss_mean": 1.1191
+        },
+        "em_damped_0.5": {
+          "bacc_mean": 0.4751,
+          "bacc_std": 0.0257,
+          "bacc_p05": 0.4344,
+          "bacc_min": 0.398,
+          "acc_mean": 0.5743,
+          "logloss_mean": 1.1031
+        }
+      }
+    },
+    "severe": {
+      "name": "16-MODEL ORACLE-LAB (severe)",
+      "dir_alpha": 0.4,
+      "n_trials": 200,
+      "n_sub": 1200,
+      "em_prior_mae": 0.0225,
+      "mean_pred_prior_mae": 0.044,
+      "methods": {
+        "argmax": {
+          "bacc_mean": 0.5204,
+          "bacc_std": 0.0388,
+          "bacc_p05": 0.4598,
+          "bacc_min": 0.4028,
+          "acc_mean": 0.5202,
+          "logloss_mean": 1.1122
+        },
+        "prior_adj_damped": {
+          "bacc_mean": 0.519,
+          "bacc_std": 0.0402,
+          "bacc_p05": 0.4622,
+          "bacc_min": 0.4107,
+          "acc_mean": 0.4812,
+          "logloss_mean": 1.1876
+        },
+        "prior_adj_full": {
+          "bacc_mean": 0.5141,
+          "bacc_std": 0.0385,
+          "bacc_p05": 0.4538,
+          "bacc_min": 0.4113,
+          "acc_mean": 0.4393,
+          "logloss_mean": 1.2762
+        },
+        "em_prior_sld": {
+          "bacc_mean": 0.4022,
+          "bacc_std": 0.037,
+          "bacc_p05": 0.3393,
+          "bacc_min": 0.3173,
+          "acc_mean": 0.6668,
+          "logloss_mean": 0.9988
+        },
+        "sinkhorn_uniform": {
+          "bacc_mean": 0.5138,
+          "bacc_std": 0.0382,
+          "bacc_p05": 0.4561,
+          "bacc_min": 0.4144,
+          "acc_mean": 0.428,
+          "logloss_mean": 1.6298
+        },
+        "sinkhorn_0744_mix": {
+          "bacc_mean": 0.5203,
+          "bacc_std": 0.0389,
+          "bacc_p05": 0.4561,
+          "bacc_min": 0.4151,
+          "acc_mean": 0.5059,
+          "logloss_mean": 1.1425
+        },
+        "sinkhorn_em_target": {
+          "bacc_mean": 0.4726,
+          "bacc_std": 0.0336,
+          "bacc_p05": 0.4127,
+          "bacc_min": 0.4,
+          "acc_mean": 0.618,
+          "logloss_mean": 0.9271
+        },
+        "em_likelihood_bacc": {
+          "bacc_mean": 0.5199,
+          "bacc_std": 0.039,
+          "bacc_p05": 0.4587,
+          "bacc_min": 0.4028,
+          "acc_mean": 0.5198,
+          "logloss_mean": 1.1122
+        },
+        "em_damped_0.5": {
+          "bacc_mean": 0.453,
+          "bacc_std": 0.0337,
+          "bacc_p05": 0.3952,
+          "bacc_min": 0.3729,
+          "acc_mean": 0.6417,
+          "logloss_mean": 0.9156
+        }
+      }
+    }
+  },
+  "aggregate_across_all_7_regimes": {
+    "argmax": {
+      "avg_bacc_mean": 0.5216,
+      "avg_bacc_p05": 0.4718,
+      "avg_bacc_min": 0.4263,
+      "avg_acc_mean": 0.5227,
+      "avg_logloss": 1.08
+    },
+    "prior_adj_damped": {
+      "avg_bacc_mean": 0.5223,
+      "avg_bacc_p05": 0.4694,
+      "avg_bacc_min": 0.4212,
+      "avg_acc_mean": 0.5009,
+      "avg_logloss": 1.1192
+    },
+    "prior_adj_full": {
+      "avg_bacc_mean": 0.5181,
+      "avg_bacc_p05": 0.4647,
+      "avg_bacc_min": 0.4228,
+      "avg_acc_mean": 0.4747,
+      "avg_logloss": 1.1657
+    },
+    "em_prior_sld": {
+      "avg_bacc_mean": 0.4435,
+      "avg_bacc_p05": 0.3773,
+      "avg_bacc_min": 0.3275,
+      "avg_acc_mean": 0.5924,
+      "avg_logloss": 1.1898
+    },
+    "sinkhorn_uniform": {
+      "avg_bacc_mean": 0.5152,
+      "avg_bacc_p05": 0.4621,
+      "avg_bacc_min": 0.414,
+      "avg_acc_mean": 0.4626,
+      "avg_logloss": 1.2845
+    },
+    "sinkhorn_0744_mix": {
+      "avg_bacc_mean": 0.5226,
+      "avg_bacc_p05": 0.47,
+      "avg_bacc_min": 0.4263,
+      "avg_acc_mean": 0.5131,
+      "avg_logloss": 1.0982
+    },
+    "sinkhorn_em_target": {
+      "avg_bacc_mean": 0.4909,
+      "avg_bacc_p05": 0.4398,
+      "avg_bacc_min": 0.3949,
+      "avg_acc_mean": 0.5726,
+      "avg_logloss": 1.0135
+    },
+    "em_likelihood_bacc": {
+      "avg_bacc_mean": 0.5213,
+      "avg_bacc_p05": 0.471,
+      "avg_bacc_min": 0.4263,
+      "avg_acc_mean": 0.5224,
+      "avg_logloss": 1.0799
+    },
+    "em_damped_0.5": {
+      "avg_bacc_mean": 0.4775,
+      "avg_bacc_p05": 0.427,
+      "avg_bacc_min": 0.3709,
+      "avg_acc_mean": 0.5823,
+      "avg_logloss": 1.0407
+    }
+  }
+}
